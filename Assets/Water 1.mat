@@ -108,8 +108,9 @@ Material:
     - _ZTestGBuffer: 3
     - _ZWrite: 1
     m_Colors:
-    - _Crest_Absorption: {r: 1.7071835, g: 0.6655005, b: 0.3510582, a: 1}
-    - _Crest_AbsorptionColor: {r: 0.2703364, g: 0.60054135, b: 0.764151, a: 0.20392157}
+    - _Crest_Absorption: {r: 0.5909482, g: 0.23036556, b: 0.12152015, a: 1}
+    - _Crest_AbsorptionColor: {r: 0.27033636, g: 0.60054135, b: 0.764151, a: 0.07058824}
+    - _Crest_Scattering: {r: 0, g: 0.09803916, b: 0.19999993, a: 0.54509807}
     - _DoubleSidedConstants: {r: 1, g: 1, b: 1, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
