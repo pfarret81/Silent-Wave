@@ -102,3 +102,13 @@ InitTestScene*.unity*
 
 # Zipped build
 Silent-Wave-build.zip
+
+# Remove heavy files and sensitive data
+/Silent Wave - NASA SAC 2025_BurstDebugInformation_DoNotShip
+/Silent Wave - NASA SAC 2025_BackUpThisFolder_ButDontShipItWithYourGame
+/Packages/com.waveharmonic.crest
+/Assets/Antony/Shark Video.mp4
+/Assets/HDRi/HDR_marslike_planet.exr
+/Assets/Textures/EarthTopo_normal.1001.png
+/Assets/Models/underwater_ground.fbx
+/Assets/Antony/model-92a-great-white-shark/textures/white-shark_normal_14.jpeg
